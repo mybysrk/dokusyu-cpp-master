@@ -8,7 +8,7 @@ int main()
     // ネストした型はとても長ったらしくて、しかもミスしてしまうかもしれない
     // std::vector<T>::referenceはT&を表すネストした型名である
     // エラー。型を間違えてしまった（昔はvはstd::vector<float>だったのかもしれない
-    std::vector<float>::reference r = v[0];
+    //std::vector<float>::reference r = v[0];
 
     // 添え字を使ってアクセスしているため
     // 型を書かなくても要素への参照を取得しているだろうと考えられる
