@@ -11,6 +11,8 @@ int main()
 {
     int i = 0;
 
+
+    std::cout << &i << std::endl;
     // int*, int, int, intでそれぞれ推論される（戻り値の型はautoで推論され、int*となる）
     std::cout << lea(&i, 16, 4, 2) << std::endl;
 }
