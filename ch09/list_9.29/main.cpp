@@ -1,3 +1,4 @@
+#include <iostream>
 #include <vector>
 
 template <typename T>
@@ -21,4 +22,7 @@ int main()
     // std::vector自体はテンプレートだが、main()関数は関数テンプレートではなく、
     // テンプレートパラメーターを使っているわけではないので、これは依存名ではない
     std::vector<int>::reference r = at(v, 0);
+
+    std::cout << "v[0] = " << r << std::endl;
+    std::cout << "size = " << size(v) << std::endl;
 }
